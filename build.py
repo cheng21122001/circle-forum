@@ -129,6 +129,9 @@ def render_shell(title, body, depth):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{esc(title)}</title>
 <link rel="stylesheet" href="{prefix}styles.css">
+<link rel="icon" href="{prefix}favicon.svg" type="image/svg+xml">
+<link rel="icon" href="{prefix}favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="{prefix}apple-touch-icon.png">
 </head>
 <body>
 <div class="topbar"><div class="wrap"><a href="{prefix}index.html">首页</a></div></div>
